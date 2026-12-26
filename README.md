@@ -1,2 +1,1 @@
-# student-management-system
-A web application to manage student records.
+Student Registration Module
